@@ -49,7 +49,7 @@ Chọn chức năng (1-5):""")
                 print("Giao dịch thất bại: Số dư của bạn không đủ")
                 continue
 
-            if transfer_money < 0:
+            if transfer_money <= 0:
                 logging.error(f"InvalidAmountError: Attempted to process -{transfer_money} VND")
                 print("Số tiền giao dịch phải lớn 0")
                 continue
